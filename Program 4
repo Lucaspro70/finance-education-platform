@@ -1,0 +1,97 @@
+"""
+Program 2: Emulating Circuits
+Author: Lucaspro70
+Date: 2025-10-10
+
+This program emulates basic logic gates and compound circuits using Python classes
+and inheritance. It prints the truth tables for six circuits, as specified in the assignment.
+"""
+
+# Base class for all gates
+class Gate:
+    def __init__(self, inputs):
+        self._inputs = inputs
+
+    def get_inputs(self):
+        return self._inputs
+
+    def set_inputs(self, inputs):
+        self._inputs = inputs
+
+    def evaluate(self):
+        return 0  # Default, overridden by subclasses
+
+# AND gate class
+class AND_Gate(Gate):
+    def evaluate(self):
+        return 1 if self._inputs[0] == 1 and self._inputs[1] == 1 else 0
+
+# OR gate class
+class OR_Gate(Gate):
+    def evaluate(self):
+        return 1 if self._inputs[0] == 1 or self._inputs[1] == 1 else 0
+
+# NOT gate class
+class NOT_Gate(Gate):
+    def evaluate(self):
+        return 1 if self._inputs[0] == 0 else 0
+
+# Subroutine 1: Basic AND gate truth table
+print("AND Gate")
+print("A B Out")
+for a in [0, 1]:
+    for b in [0, 1]:
+        gate = AND_Gate([a, b])
+        print(f"{a} {b} {gate.evaluate()}")
+print()
+
+# Subroutine 2: Basic OR gate truth table
+print("OR Gate")
+print("A B Out")
+for a in [0, 1]:
+    for b in [0, 1]:
+        gate = OR_Gate([a, b])
+        print(f"{a} {b} {gate.evaluate()}")
+print()
+
+# Subroutine 3: Basic NOT gate truth table
+print("NOT Gate")
+print("A Out")
+for a in [0, 1]:
+    gate = NOT_Gate([a])
+    print(f"{a} {gate.evaluate()}")
+print()
+
+# Subroutine 4: NAND gate truth table, using AND and NOT gates
+print("NAND Gate")
+print("A B Out")
+for a in [0, 1]:
+    for b in [0, 1]:
+        and_gate = AND_Gate([a, b])
+        not_gate = NOT_Gate([and_gate.evaluate()])
+        print(f"{a} {b} {not_gate.evaluate()}")
+print()
+
+# Subroutine 5: Circuit drawing 1 (replace with your actual circuit if needed)
+print("Circuit Drawing 1")
+print("A B C Out")
+for a in [0, 1]:
+    for b in [0, 1]:
+        for c in [0, 1]:
+            and_gate = AND_Gate([a, b])
+            not_gate = NOT_Gate([c])
+            or_gate = OR_Gate([and_gate.evaluate(), not_gate.evaluate()])
+            print(f"{a} {b} {c} {or_gate.evaluate()}")
+print()
+
+# Subroutine 6: Circuit drawing 2 (replace with your actual circuit if needed)
+print("Circuit Drawing 2")
+print("A B C Out")
+for a in [0, 1]:
+    for b in [0, 1]:
+        for c in [0, 1]:
+            or_gate = OR_Gate([a, b])
+            and_gate = AND_Gate([or_gate.evaluate(), c])
+            not_gate = NOT_Gate([and_gate.evaluate()])
+            print(f"{a} {b} {c} {not_gate.evaluate()}")
+print()

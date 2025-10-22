@@ -1,0 +1,50 @@
+2025-10-18 14:07:45,027 - enhanced_api_scraper - INFO - Database initialized successfully
+2025-10-18 14:07:45,028 - enhanced_api_scraper - WARNING - Redis not available, using in-memory cache: Error 61 connecting to localhost:6379. Connection refused.
+2025-10-18 14:07:49,688 - enhanced_api_scraper - INFO - Database initialized successfully
+2025-10-18 14:07:49,690 - enhanced_api_scraper - WARNING - Redis not available, using in-memory cache: Error 61 connecting to localhost:6379. Connection refused.
+2025-10-18 14:07:50,605 - yfinance - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: INVALID_SYMBOL_XYZ"}}}
+2025-10-18 14:07:51,271 - yfinance - ERROR - $INVALID_SYMBOL_XYZ: possibly delisted; no price data found  (period=1d) (Yahoo error = "No data found, symbol may be delisted")
+2025-10-18 14:08:48,404 - enhanced_api_scraper - INFO - Database initialized successfully
+2025-10-18 14:08:48,406 - enhanced_api_scraper - WARNING - Redis not available, using in-memory cache: Error 61 connecting to localhost:6379. Connection refused.
+2025-10-18 14:08:52,327 - yfinance - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIKE"}}}
+2025-10-18 14:08:52,950 - yfinance - ERROR - $NIKE: possibly delisted; no price data found  (period=1d) (Yahoo error = "No data found, symbol may be delisted")
+2025-10-18 14:09:09,329 - yfinance - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: GOOGL NADELLA"}}}
+2025-10-18 14:09:10,068 - yfinance - ERROR - $GOOGL NADELLA: possibly delisted; no price data found  (period=1d) (Yahoo error = "No data found, symbol may be delisted")
+2025-10-18 14:09:11,188 - yfinance - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIKE"}}}
+2025-10-18 14:09:11,504 - yfinance - ERROR - $NIKE: possibly delisted; no price data found  (period=1d) (Yahoo error = "No data found, symbol may be delisted")
+2025-10-18 14:10:16,939 - __main__ - INFO - Database initialized successfully
+2025-10-18 14:10:16,941 - __main__ - WARNING - Redis not available, using in-memory cache: Error 61 connecting to localhost:6379. Connection refused.
+2025-10-18 14:10:25,822 - enhanced_api_scraper - INFO - Database initialized successfully
+2025-10-18 14:10:25,823 - enhanced_api_scraper - WARNING - Redis not available, using in-memory cache: Error 61 connecting to localhost:6379. Connection refused.
+2025-10-18 14:10:29,674 - enhanced_api_scraper - INFO - Database initialized successfully
+2025-10-18 14:10:29,676 - enhanced_api_scraper - WARNING - Redis not available, using in-memory cache: Error 61 connecting to localhost:6379. Connection refused.
+2025-10-18 14:10:30,437 - yfinance - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: INVALID_SYMBOL_XYZ"}}}
+2025-10-18 14:10:31,044 - yfinance - ERROR - $INVALID_SYMBOL_XYZ: possibly delisted; no price data found  (period=1d) (Yahoo error = "No data found, symbol may be delisted")
+2025-10-18 14:10:38,655 - enhanced_api_scraper - INFO - Database initialized successfully
+2025-10-18 14:10:38,657 - enhanced_api_scraper - WARNING - Redis not available, using in-memory cache: Error 61 connecting to localhost:6379. Connection refused.
+2025-10-18 14:10:45,017 - yfinance - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIKE"}}}
+2025-10-18 14:10:45,636 - yfinance - ERROR - $NIKE: possibly delisted; no price data found  (period=1d) (Yahoo error = "No data found, symbol may be delisted")
+2025-10-18 14:10:55,441 - yfinance - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: GOOGL NADELLA"}}}
+2025-10-18 14:10:56,069 - yfinance - ERROR - $GOOGL NADELLA: possibly delisted; no price data found  (period=1d) (Yahoo error = "No data found, symbol may be delisted")
+2025-10-18 14:11:01,956 - yfinance - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIKE"}}}
+2025-10-18 14:11:02,274 - yfinance - ERROR - $NIKE: possibly delisted; no price data found  (period=1d) (Yahoo error = "No data found, symbol may be delisted")
+2025-10-18 14:14:47,052 - enhanced_api_scraper - INFO - Database initialized successfully
+2025-10-18 14:14:47,053 - enhanced_api_scraper - WARNING - Redis not available, using in-memory cache: Error 61 connecting to localhost:6379. Connection refused.
+2025-10-18 14:14:50,231 - yfinance - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIKE"}}}
+2025-10-18 14:14:50,853 - yfinance - ERROR - $NIKE: possibly delisted; no price data found  (period=1d) (Yahoo error = "No data found, symbol may be delisted")
+2025-10-18 14:14:58,990 - yfinance - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: GOOGL NADELLA"}}}
+2025-10-18 14:14:59,605 - yfinance - ERROR - $GOOGL NADELLA: possibly delisted; no price data found  (period=1d) (Yahoo error = "No data found, symbol may be delisted")
+2025-10-18 14:15:02,437 - enhanced_api_scraper - INFO - Database initialized successfully
+2025-10-18 14:15:02,439 - enhanced_api_scraper - WARNING - Redis not available, using in-memory cache: Error 61 connecting to localhost:6379. Connection refused.
+2025-10-18 14:15:02,849 - enhanced_api_scraper - ERROR - Error fetching market sentiment: Event loop is closed
+2025-10-18 14:15:02,850 - enhanced_api_scraper - ERROR - Error fetching from Alpha Vantage for AAPL: Event loop is closed
+2025-10-18 14:15:03,365 - enhanced_api_scraper - ERROR - Error fetching from Alpha Vantage for MSFT: Event loop is closed
+2025-10-18 14:15:04,226 - enhanced_api_scraper - ERROR - Error fetching from Alpha Vantage for GOOGL: Event loop is closed
+2025-10-18 14:15:04,620 - enhanced_api_scraper - ERROR - Error fetching from Alpha Vantage for AMZN: Event loop is closed
+2025-10-18 14:15:04,902 - enhanced_api_scraper - ERROR - Error fetching from Alpha Vantage for TSLA: Event loop is closed
+2025-10-18 14:15:05,223 - enhanced_api_scraper - ERROR - Error fetching from CoinGecko for BTC: Event loop is closed
+2025-10-18 14:15:05,223 - enhanced_api_scraper - ERROR - Error fetching from Binance for BTC: Event loop is closed
+2025-10-18 14:15:05,223 - enhanced_api_scraper - ERROR - Error fetching from CoinGecko for ETH: Event loop is closed
+2025-10-18 14:15:05,223 - enhanced_api_scraper - ERROR - Error fetching from Binance for ETH: Event loop is closed
+2025-10-18 14:15:05,223 - enhanced_api_scraper - ERROR - Error fetching from CoinGecko for ADA: Event loop is closed
+2025-10-18 14:15:05,223 - enhanced_api_scraper - ERROR - Error fetching from Binance for ADA: Event loop is closed

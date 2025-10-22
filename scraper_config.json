@@ -1,0 +1,49 @@
+{
+  "api_keys": {
+    "alpha_vantage": "demo",
+    "polygon": "demo", 
+    "finnhub": "demo",
+    "coinmarketcap": "demo",
+    "binance": "free",
+    "coingecko": "free"
+  },
+  "redis": {
+    "host": "localhost",
+    "port": 6379,
+    "db": 0
+  },
+  "cache": {
+    "ttl": 300,
+    "max_size": 10000
+  },
+  "rate_limits": {
+    "alpha_vantage": 5,
+    "polygon": 5,
+    "finnhub": 60,
+    "yahoo_finance": 1000,
+    "coinmarketcap": 30,
+    "coingecko": 50,
+    "binance": 1200,
+    "coinbase": 10000
+  },
+  "database": {
+    "path": "market_data.db",
+    "backup_interval": 3600
+  },
+  "websocket": {
+    "enabled": true,
+    "reconnect_interval": 30,
+    "ping_interval": 20
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "enhanced_scraper.log",
+    "max_size": "10MB",
+    "backup_count": 5
+  },
+  "monitoring": {
+    "health_check_interval": 60,
+    "metrics_enabled": true,
+    "alerts_enabled": true
+  }
+}

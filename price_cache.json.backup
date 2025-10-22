@@ -1,0 +1,27 @@
+{
+  "timestamp": 1760970393.3411682,
+  "prices": {
+    "Bitcoin (BTC)": 110882.0,
+    "Ethereum (ETH)": 4023.88,
+    "Tether (USDT)": 1.0,
+    "BNB (BNB)": 1103.36,
+    "Solana (SOL)": 191.07,
+    "USD Coin (USDC)": 0.999806,
+    "XRP (XRP)": 2.46,
+    "Dogecoin (DOGE)": 0.20032,
+    "Toncoin (TON)": 2.25,
+    "Cardano (ADA)": 0.665544,
+    "Avalanche (AVAX)": 20.63,
+    "Chainlink (LINK)": 18.94,
+    "Polygon (MATIC)": "N/A",
+    "Litecoin (LTC)": 94.99,
+    "Bitcoin Cash (BCH)": 481.63,
+    "Stellar (XLM)": 0.326101,
+    "VeChain (VET)": 0.01809957,
+    "Internet Computer (ICP)": 3.16,
+    "Filecoin (FIL)": 1.61,
+    "TRON (TRX)": 0.322778,
+    "Algorand (ALGO)": 0.189967
+  },
+  "version": "2.0.0"
+}

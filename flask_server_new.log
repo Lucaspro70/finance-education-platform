@@ -1,0 +1,132 @@
+INFO:database:Database initialized successfully
+INFO:__main__:Starting Finance Hub server on 0.0.0.0:5001
+INFO:__main__:Debug mode: False
+ * Serving Flask app 'app'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.4.28:5001
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:utils:Cache expired (age: 206662.5s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:education:Looking for price for symbol: AAPL
+INFO:education:Found stock price for AAPL: 175.5
+INFO:education:Updated AAPL: price=$175.5, value=$351.00, P&L=-0.19%
+INFO:education:Looking for price for symbol: NFLX
+INFO:education:Found stock price for NFLX: 590.25
+INFO:education:Updated NFLX: price=$590.25, value=$4722.00, P&L=32.63%
+ERROR:education:Error in student_simulation_dashboard: Encountered unknown tag 'endif'.
+ERROR:education:Traceback: Traceback (most recent call last):
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/education.py", line 733, in student_simulation_dashboard
+    return render_template('education/student_simulation_dashboard.html',
+                         class_info=class_info,
+    ...<2 lines>...
+                         holdings=portfolio.get('holdings', []) if portfolio else [],
+                         class_id=class_id)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/flask/templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/templates/education/student_simulation_dashboard.html", line 697, in template
+    {% endif %}
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'endif'.
+
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:25:13] "[32mGET /education/student/class/3/simulation HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:25:13] "GET /education/student/classes HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 6.9s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:education:Looking for price for symbol: AAPL
+INFO:education:Found stock price for AAPL: 175.5
+INFO:education:Updated AAPL: price=$175.5, value=$351.00, P&L=-0.19%
+INFO:education:Looking for price for symbol: NFLX
+INFO:education:Found stock price for NFLX: 590.25
+INFO:education:Updated NFLX: price=$590.25, value=$4722.00, P&L=32.63%
+ERROR:education:Error in student_simulation_dashboard: Encountered unknown tag 'endif'.
+ERROR:education:Traceback: Traceback (most recent call last):
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/education.py", line 733, in student_simulation_dashboard
+    return render_template('education/student_simulation_dashboard.html',
+                         class_info=class_info,
+    ...<2 lines>...
+                         holdings=portfolio.get('holdings', []) if portfolio else [],
+                         class_id=class_id)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/flask/templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/templates/education/student_simulation_dashboard.html", line 697, in template
+    {% endif %}
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'endif'.
+
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:25:20] "[32mGET /education/student/class/3/simulation HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:25:20] "GET /education/student/classes HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 15.9s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:education:Looking for price for symbol: AAPL
+INFO:education:Found stock price for AAPL: 175.5
+INFO:education:Updated AAPL: price=$175.5, value=$351.00, P&L=-0.19%
+INFO:education:Looking for price for symbol: NFLX
+INFO:education:Found stock price for NFLX: 590.25
+INFO:education:Updated NFLX: price=$590.25, value=$4722.00, P&L=32.63%
+ERROR:education:Error in student_simulation_dashboard: Encountered unknown tag 'endif'.
+ERROR:education:Traceback: Traceback (most recent call last):
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/education.py", line 733, in student_simulation_dashboard
+    return render_template('education/student_simulation_dashboard.html',
+                         class_info=class_info,
+    ...<2 lines>...
+                         holdings=portfolio.get('holdings', []) if portfolio else [],
+                         class_id=class_id)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/flask/templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/.venv/lib/python3.13/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/Users/lucas_procious/Downloads/9K Projects/untitled folder/python /h/templates/education/student_simulation_dashboard.html", line 697, in template
+    {% endif %}
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'endif'.
+
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:25:29] "[32mGET /education/student/class/3/simulation HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:25:29] "GET /education/student/classes HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:25:43] "[32mGET /education/student/class/3/simulation HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:26:14] "[32mGET /education/student/class/3/simulation HTTP/1.1[0m" 302 -

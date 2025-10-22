@@ -1,0 +1,459 @@
+INFO:database:Database initialized successfully
+INFO:__main__:Starting Finance Hub server on 0.0.0.0:5001
+INFO:__main__:Debug mode: False
+ * Serving Flask app 'app'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.4.28:5001
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:26:49] "[32mGET /education/student/class/3/simulation HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:29:15] "[32mGET /education/student/class/3/simulation?id=3d6e5589-d881-48e4-8778-fa1cdb30c065&vscodeBrowserReqId=1759717755453 HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:29:15] "GET /education/login HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 277.3s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:education:Looking for price for symbol: AAPL
+INFO:education:Found stock price for AAPL: 175.5
+INFO:education:Updated AAPL: price=$175.5, value=$351.00, P&L=-0.19%
+INFO:education:Looking for price for symbol: NFLX
+INFO:education:Found stock price for NFLX: 590.25
+INFO:education:Updated NFLX: price=$590.25, value=$4722.00, P&L=32.63%
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:29:51] "GET /education/student/class/3/simulation HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:29:52] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 30.4s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:30:22] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:30:22] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 60.4s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:30:52] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:30:52] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 30.2s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:31:22] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:31:22] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 59.1s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:education:Looking for price for symbol: AAPL
+INFO:education:Found stock price for AAPL: 175.5
+INFO:education:Updated AAPL: price=$175.5, value=$351.00, P&L=-0.19%
+INFO:education:Looking for price for symbol: NFLX
+INFO:education:Found stock price for NFLX: 590.25
+INFO:education:Updated NFLX: price=$590.25, value=$4722.00, P&L=32.63%
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:31:51] "GET /education/student/class/3/simulation HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:31:51] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 60.2s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:31:52] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:31:52] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 29.1s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:32:21] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:32:21] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 29.7s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:32:22] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:32:22] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 59.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:32:52] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:32:52] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 59.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:32:52] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:32:52] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 89.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:33:22] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:33:22] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 29.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:33:52] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:33:52] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 37.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:34:00] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:34:00] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 59.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:34:22] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:34:22] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 89.9s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Cache expired (age: 89.9s)
+INFO:utils:Fetching fresh prices from API...
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:34:52] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:education:Looking for price for symbol: AAPL
+INFO:utils:Cache saved with 21 prices
+INFO:education:Found stock price for AAPL: 175.5
+INFO:education:Updated AAPL: price=$175.5, value=$351.00, P&L=-0.19%
+INFO:education:Looking for price for symbol: NFLX
+INFO:education:Found stock price for NFLX: 590.25
+INFO:education:Updated NFLX: price=$590.25, value=$4722.00, P&L=32.63%
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:34:52] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:34:52] "GET /education/student/class/3/simulation HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:34:53] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 30.7s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:35:23] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:35:23] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 60.7s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:35:53] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:35:53] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 6.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:36:00] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:36:00] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 29.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:36:23] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:36:23] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 58.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:education:Looking for price for symbol: AAPL
+INFO:education:Found stock price for AAPL: 175.5
+INFO:education:Updated AAPL: price=$175.5, value=$351.00, P&L=-0.19%
+INFO:education:Looking for price for symbol: NFLX
+INFO:education:Found stock price for NFLX: 590.25
+INFO:education:Updated NFLX: price=$590.25, value=$4722.00, P&L=32.63%
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:36:52] "GET /education/student/class/3/simulation HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:36:53] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 59.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:36:53] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:36:53] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 89.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:37:23] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:37:23] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:37:23] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 0.0s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:37:23] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 29.9s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:37:53] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:37:53] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 29.9s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:37:53] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:37:53] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 58.3s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:education:Looking for price for symbol: AAPL
+INFO:education:Found stock price for AAPL: 175.5
+INFO:education:Updated AAPL: price=$175.5, value=$351.00, P&L=-0.19%
+INFO:education:Looking for price for symbol: NFLX
+INFO:education:Found stock price for NFLX: 590.25
+INFO:education:Updated NFLX: price=$590.25, value=$4722.00, P&L=32.63%
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:22] "GET /education/student/class/3/simulation HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:22] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 59.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:23] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:23] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:36] "GET /education/dashboard HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 76.1s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:40] "GET /education/student/class/3/market HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 1.1s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:41] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:47] "POST /education/student/trade/buy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:49] "POST /education/student/trade/buy HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 13.6s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:53] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:53] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:57] "POST /education/student/trade/buy HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:38:59] "POST /education/student/trade/buy HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 20.6s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:00] "GET /education/api/market-prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:00] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 21.9s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:education:Looking for price for symbol: AAPL
+INFO:education:Found stock price for AAPL: 175.5
+INFO:education:Updated AAPL: price=$175.5, value=$351.00, P&L=-0.19%
+INFO:education:Looking for price for symbol: NFLX
+INFO:education:Found stock price for NFLX: 590.25
+INFO:education:Updated NFLX: price=$590.25, value=$4722.00, P&L=32.63%
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:02] "GET /education/student/class/3/simulation HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:02] "GET /education/api/portfolio-data/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:08] "GET /education/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:12] "GET /education/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:16] "[32mGET /education/logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:16] "GET /education/ HTTP/1.1" 200 -
+INFO:__main__:Loading main dashboard
+INFO:utils:Using cached prices (age: 37.7s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:17] "GET /hub HTTP/1.1" 200 -
+INFO:utils:Using cached prices (age: 38.8s)
+INFO:utils:Using cached prices (avoiding API rate limit)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:18] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Historical cache expired (age: 250527.0s)
+INFO:utils:Fetching fresh historical data for Bitcoin (BTC) -> BTC
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 1 entries
+INFO:utils:Cached historical data for Bitcoin (BTC): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:19] "GET /api/historical/Bitcoin%20(BTC)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.3s)
+INFO:utils:Fetching fresh historical data for Ethereum (ETH) -> ETH
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 2 entries
+INFO:utils:Cached historical data for Ethereum (ETH): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:20] "GET /api/historical/Ethereum%20(ETH)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Tether (USDT) -> USDT
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 3 entries
+INFO:utils:Cached historical data for Tether (USDT): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:21] "GET /api/historical/Tether%20(USDT)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for BNB (BNB) -> BNB
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 4 entries
+INFO:utils:Cached historical data for BNB (BNB): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:22] "GET /api/historical/BNB%20(BNB)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Solana (SOL) -> SOL
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 5 entries
+INFO:utils:Cached historical data for Solana (SOL): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:23] "GET /api/historical/Solana%20(SOL)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.1s)
+INFO:utils:Fetching fresh historical data for Bitcoin (BTC) -> BTC
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for USD Coin (USDC) -> USDC
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Using cached historical data (age: 0.6s)
+INFO:utils:Using cached historical data for Bitcoin (BTC)
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:23] "GET /api/historical/Bitcoin%20(BTC)?days=30 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:23] "[32mGET /education/api/market-prices HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:23] "[32mGET /education/api/portfolio-data/3 HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:23] "GET /education/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:23] "GET /education/login HTTP/1.1" 200 -
+INFO:utils:Historical cache saved with 6 entries
+INFO:utils:Cached historical data for USD Coin (USDC): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:23] "GET /api/historical/USD%20Coin%20(USDC)?days=30 HTTP/1.1" 200 -
+INFO:utils:Historical cache saved with 6 entries
+INFO:utils:Cached historical data for Bitcoin (BTC): 366 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:24] "GET /api/historical/Bitcoin%20(BTC)?days=365 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.0s)
+INFO:utils:Fetching fresh historical data for XRP (XRP) -> XRP
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 7 entries
+INFO:utils:Cached historical data for XRP (XRP): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:24] "GET /api/historical/XRP%20(XRP)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Dogecoin (DOGE) -> DOGE
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 8 entries
+INFO:utils:Cached historical data for Dogecoin (DOGE): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:25] "GET /api/historical/Dogecoin%20(DOGE)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Toncoin (TON) -> TON
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 9 entries
+INFO:utils:Cached historical data for Toncoin (TON): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:26] "GET /api/historical/Toncoin%20(TON)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Cardano (ADA) -> ADA
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 10 entries
+INFO:utils:Cached historical data for Cardano (ADA): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:27] "GET /api/historical/Cardano%20(ADA)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.1s)
+INFO:utils:Fetching fresh historical data for XRP (XRP) -> XRP
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Avalanche (AVAX) -> AVAX
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 11 entries
+INFO:utils:Cached historical data for XRP (XRP): 8 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:27] "GET /api/historical/XRP%20(XRP)?days=7 HTTP/1.1" 200 -
+INFO:utils:Historical cache saved with 11 entries
+INFO:utils:Cached historical data for Avalanche (AVAX): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:28] "GET /api/historical/Avalanche%20(AVAX)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Chainlink (LINK) -> LINK
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 12 entries
+INFO:utils:Cached historical data for Chainlink (LINK): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:29] "GET /api/historical/Chainlink%20(LINK)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Polygon (MATIC) -> MATIC
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 13 entries
+INFO:utils:Cached historical data for Polygon (MATIC): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:29] "GET /api/historical/Polygon%20(MATIC)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Litecoin (LTC) -> LTC
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 14 entries
+INFO:utils:Cached historical data for Litecoin (LTC): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:30] "GET /api/historical/Litecoin%20(LTC)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Bitcoin Cash (BCH) -> BCH
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 15 entries
+INFO:utils:Cached historical data for Bitcoin Cash (BCH): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:31] "GET /api/historical/Bitcoin%20Cash%20(BCH)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Stellar (XLM) -> XLM
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 16 entries
+INFO:utils:Cached historical data for Stellar (XLM): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:32] "GET /api/historical/Stellar%20(XLM)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for VeChain (VET) -> VET
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 17 entries
+INFO:utils:Cached historical data for VeChain (VET): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:33] "GET /api/historical/VeChain%20(VET)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Internet Computer (ICP) -> ICP
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 18 entries
+INFO:utils:Cached historical data for Internet Computer (ICP): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:34] "GET /api/historical/Internet%20Computer%20(ICP)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Filecoin (FIL) -> FIL
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 19 entries
+INFO:utils:Cached historical data for Filecoin (FIL): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:35] "GET /api/historical/Filecoin%20(FIL)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for TRON (TRX) -> TRX
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 20 entries
+INFO:utils:Cached historical data for TRON (TRX): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:36] "GET /api/historical/TRON%20(TRX)?days=30 HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 0.2s)
+INFO:utils:Fetching fresh historical data for Algorand (ALGO) -> ALGO
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 21 entries
+INFO:utils:Cached historical data for Algorand (ALGO): 31 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:36] "GET /api/historical/Algorand%20(ALGO)?days=30 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:53] "[32mGET /education/student/class/3/simulation HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:53] "[32mGET /education/api/market-prices HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:53] "[32mGET /education/api/portfolio-data/3 HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:53] "GET /education/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:53] "GET /education/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:53] "GET /education/login HTTP/1.1" 200 -
+INFO:utils:Using cached historical data (age: 21.1s)
+INFO:utils:Fetching fresh historical data for Avalanche (AVAX) -> AVAX
+INFO:utils:Making API request to https://min-api.cryptocompare.com/data/v2/histoday (attempt 1/3)
+INFO:utils:Historical cache saved with 22 entries
+INFO:utils:Cached historical data for Avalanche (AVAX): 366 points
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:39:58] "GET /api/historical/Avalanche%20(AVAX)?days=365 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:41:00] "[32mGET /education/api/portfolio-data/3 HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:41:00] "[32mGET /education/api/market-prices HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:41:00] "GET /education/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:41:00] "GET /education/login HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 159.6s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:41:19] "GET /api/prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:41:53] "[32mGET /education/student/class/3/simulation HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:41:53] "GET /education/login HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 119.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:43:19] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 119.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:45:19] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 119.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:47:19] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 119.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:49:19] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 161.4s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:52:01] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 119.1s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:54:00] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 119.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:56:00] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 119.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 22:58:00] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 119.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 23:00:00] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 119.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 23:02:00] "GET /api/prices HTTP/1.1" 200 -
+INFO:utils:Cache expired (age: 119.8s)
+INFO:utils:Fetching fresh prices from API...
+INFO:utils:Making API request to https://api.coingecko.com/api/v3/simple/price (attempt 1/3)
+INFO:utils:Successfully fetched 21/21 prices
+INFO:utils:Cache saved with 21 prices
+INFO:werkzeug:127.0.0.1 - - [05/Oct/2025 23:04:00] "GET /api/prices HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [10/Oct/2025 11:29:07] "[32mGET /education/student/class/3/simulation?id=585a72b0-8be1-4eff-b1d1-65011e6ffee1&vscodeBrowserReqId=1760110147049 HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [10/Oct/2025 11:29:07] "GET /education/login HTTP/1.1" 200 -
